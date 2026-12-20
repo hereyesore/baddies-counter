@@ -47,6 +47,10 @@ The leaderboard shows *lifetime* slays. When you press START, Slay Tracker write
 
 ## Safety
 
+[![VirusTotal: 0/62](https://img.shields.io/badge/VirusTotal-0%2F62%20clean-brightgreen)](https://www.virustotal.com/gui/file/ac76418829a6eca89eb53a242f65c09e0fa2e2ddf70c27f245f005b6fee58665)
+
+The v1.0 release zip was scanned on VirusTotal: **0 of 62 antivirus engines flagged it** ([see the report](https://www.virustotal.com/gui/file/ac76418829a6eca89eb53a242f65c09e0fa2e2ddf70c27f245f005b6fee58665)).
+
 Everything is open source and readable. No internet, no keylogging, and nothing touches Roblox. Full details, and how to check it yourself, are in **[SECURITY.md](SECURITY.md)**.
 
 ## License
