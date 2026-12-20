@@ -1,5 +1,6 @@
 """
 Slay Tracker - live 5v5 slay counter for Roblox (Windows)
+by eyesore  -  https://github.com/hereyesore/baddies-counter
 
 How it works:
   1. Before the match, type each team's names in the setup window.
@@ -799,7 +800,7 @@ class SetupWindow:
         self.overlay = None
         self.slot_info = {}   # (team, slot) -> (name when picked, slays then, look)
         self.saved_match = None   # score kept when you open setup mid-match
-        root.title("Slay Tracker - Setup")
+        root.title("Slay Tracker - Setup  (by eyesore)")
         root.configure(bg=BG)
         root.resizable(False, False)
         self._build()
@@ -812,8 +813,10 @@ class SetupWindow:
 
     def _build(self):
         r = self.root
-        tk.Label(r, text="Slay Tracker", bg=BG, fg=FG, font=(FONT, 16, "bold")).grid(
-            row=0, column=0, columnspan=2, pady=(12, 0))
+        head = tk.Frame(r, bg=BG)
+        head.grid(row=0, column=0, columnspan=2, pady=(12, 0))
+        tk.Label(head, text="Slay Tracker", bg=BG, fg=FG, font=(FONT, 16, "bold")).pack()
+        tk.Label(head, text="by eyesore", bg=BG, fg="#c77dff", font=(FONT, 9, "italic")).pack()
         tk.Label(r, text="Use 'Pick players' to click people into teams, or type names (any caps / short names work)",
                  bg=BG, fg=DIM, font=(FONT, 9)).grid(row=1, column=0, columnspan=2, pady=(0, 8))
 
@@ -1397,6 +1400,8 @@ class Overlay:
         head.pack(fill="x")
         title = tk.Label(head, text="  SLAYS", bg=PANEL, fg=DIM, font=f["head"])
         title.pack(side="left")
+        credit = tk.Label(head, text="by eyesore", bg=PANEL, fg="#7a5a96", font=f["status"])
+        credit.pack(side="left", padx=(4, 0))
         self.lock_lbl = tk.Label(head, text="", bg=PANEL, fg="#ffb020", font=f["head"])
         self.lock_lbl.pack(side="left")
         for key, txt, cmd in (("quit", "✕", lambda: self.ask("Close the tracker?", self.quit)),
@@ -1411,7 +1416,7 @@ class Overlay:
             b.pack(side="right")
             b.bind("<Button-1>", lambda e, c=cmd: c())
             setattr(self, key + "_btn", b)
-        for wid in (head, title):
+        for wid in (head, title, credit):
             wid.bind("<ButtonPress-1>", self._drag_start)
             wid.bind("<B1-Motion>", self._drag_move)
             wid.bind("<ButtonRelease-1>", self._drag_end)

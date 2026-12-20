@@ -45,4 +45,4 @@ Tesseract's installer asks for admin permission (Windows shows a "Yes/No" prompt
 
 ## Found a problem?
 
-Open an issue on the project page, or contact whoever shared it with you.
+Open an issue at https://github.com/hereyesore/baddies-counter/issues or message eyesore.

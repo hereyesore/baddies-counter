@@ -1,5 +1,8 @@
 # Slay Tracker
 
+**by eyesore**
+
+
 A live slay counter for Roblox 5v5s (or 2v2, 3v3…). It reads the in-game leaderboard, adds up each team's slays for the current match, and shows who's winning in a small scoreboard over the game.
 
 ![Slay Tracker scoreboard](screenshot.png)
@@ -49,3 +52,5 @@ Everything is open source and readable. No internet, no keylogging, and nothing 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+Slay Tracker is **by eyesore**. If you share or remix it, please keep the credit.

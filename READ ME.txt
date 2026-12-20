@@ -1,4 +1,5 @@
 SLAY TRACKER - live slay counter for Roblox 5v5s (Windows)
+by eyesore - https://github.com/hereyesore/baddies-counter
 
 SAFETY
   Open source: no internet, no keylogging, doesn't touch Roblox. See SECURITY.md.

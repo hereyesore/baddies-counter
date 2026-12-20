@@ -1,4 +1,4 @@
-# Slay Tracker installer
+# Slay Tracker installer  -  by eyesore
 # Installs Python, Tesseract OCR (the text reader) and the Python add-ons,
 # puts a "Slay Tracker" shortcut on the Desktop, then opens the tracker.
 # Anything already installed is skipped, so running this again is safe.
@@ -51,6 +51,7 @@ function Find-Tesseract {
 
 Say '======================================' Yellow
 Say '        Slay Tracker - Installer' Yellow
+Say '               by eyesore' Magenta
 Say '======================================' Yellow
 Say 'This can take a few minutes. If Windows asks for permission, click Yes.'
 
