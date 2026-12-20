@@ -1,0 +1,4 @@
+# personal settings and logs made when you run the tracker
+slay_tracker_config.json
+slay_tracker_error.log
+__pycache__/

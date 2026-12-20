@@ -1,0 +1,46 @@
+SLAY TRACKER - live slay counter for Roblox 5v5s (Windows)
+
+SAFETY
+  Open source: no internet, no keylogging, doesn't touch Roblox. See SECURITY.md.
+
+SETUP (one time)
+  1. Right-click the zip and choose "Extract All..." (don't run it from inside the zip).
+  2. Open the extracted folder and double-click "Install Slay Tracker".
+     - If Windows says "Windows protected your PC", click "More info" then "Run anyway".
+     - If it asks "Do you want to allow this app to make changes", click Yes
+       (that's the text reader installing).
+  3. When it finishes, Slay Tracker opens and a "Slay Tracker" shortcut is on your Desktop.
+
+  Keep this folder where it is. If you move it, run the installer again
+  so the Desktop shortcut points to the new place.
+
+EACH TIME YOU OPEN IT
+  It starts fresh: no players and no leaderboard area (your scoreboard look is kept).
+
+EACH MATCH
+  1. "Select leaderboard area" and drag a box around the names and Slays.
+  2. Press "Pick players" and open the leaderboard in Roblox. Everyone on it shows up -
+     click each person into Team 1 or Team 2. Scroll the leaderboard to add people
+     further down. Group rows like VIP are left out automatically.
+     (You can also just type names: caps don't matter and short names work.)
+  3. Optional: "Check players" shows a green check for everyone it can find.
+  4. Press START. You can close the leaderboard; open it now and then to update.
+     If some players are further down the list, scroll down once in a while -
+     the scoreboard remembers everyone and catches up when they're on screen.
+  5. New match: press the reset button and confirm (or press Ctrl+Shift+R twice).
+     Reset, settings and close always ask "are you sure?" first.
+     Opening settings mid-match keeps the score: press START again and choose "continue".
+
+NAMES THE PROGRAM CAN'T READ (like lIlIlI)
+  They show "-" on the scoreboard. With the leaderboard open, click the name
+  and pick their row. From then on it follows them by their slay number.
+  It also remembers what the name looked like, so next time it usually finds them alone.
+
+HOTKEYS (work in fullscreen)
+  Ctrl+Shift+H  hide / show        Ctrl+Shift+T  pin on top / normal window
+  Ctrl+Shift+L  lock (click-through)  Ctrl+Shift+Up/Down  bigger / smaller
+  Ctrl+Shift+P  player list on/off    Ctrl+Shift+R  reset (press twice)
+
+IF SOMETHING GOES WRONG
+  Errors pop up on screen and are saved to slay_tracker_error.log in this folder.
+  Send that file (or a screenshot) to whoever set this up.
