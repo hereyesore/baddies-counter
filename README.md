@@ -5,7 +5,7 @@
 
 A live slay counter for Roblox 5v5s (or 2v2, 3v3…). It reads the in-game leaderboard, adds up each team's slays for the current match, and shows who's winning in a small scoreboard over the game.
 
-![Slay Tracker scoreboard](screenshot.png)
+![Slay Tracker scoreboard](https://raw.githubusercontent.com/hereyesore/baddies-counter/main/screenshot.png)
 
 > Not affiliated with Roblox. Slay Tracker only reads your screen and never interacts with the game. See [SECURITY.md](SECURITY.md).
 
